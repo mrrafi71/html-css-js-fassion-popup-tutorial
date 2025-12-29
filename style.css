@@ -1,0 +1,133 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    color: white;
+}
+
+.overlay {
+    background: rgba(0, 0, 0, 0.3);
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 50;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.4s ease-in-out;
+}
+
+.popup {
+    background: #0b0602;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 500px;
+    width: 750px;
+    z-index: 1;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+}
+
+.left-side {
+    max-width: 100%;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    position: relative;
+}
+
+.left-side img {
+    width: 100%;
+}
+
+.right-side {
+    max-width: 100%;
+    width: 100%;
+    height: 100%;
+    position: relative;
+    overflow: hidden;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;
+}
+.right-side h1 {
+    font-size: 2.4rem;
+    font-weight: 300;
+    line-height: 35px;
+}
+
+.right-side p {
+    font-size: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #999;
+    margin-top: 20px;
+}
+
+.right-side button {
+    font-family: Arial, Helvetica, sans-serif;
+    border: 1px solid rgba(225, 225, 225, 0.7);
+    background: none;
+    color: white;
+    padding: 10px 15px;
+    font-weight: 500;
+    margin-top: 20px;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+
+.right-side button:hover {
+    background: white;
+    color: #0b0602;
+}
+
+#closeBtn {
+    position: absolute;
+    background: rgba(225, 225, 225, 0.295);
+    height: 35px;
+    width: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 1000px;
+    right: 10px;
+    top: 10px;
+    cursor: pointer;
+    z-index: 1;
+    transition: all 0.3s ease-in-out;
+}
+
+#closeBtn:hover {
+    background: rgba(225, 225, 225, 0.4);
+    rotate: -90deg;
+}
+
+#openBtn {
+    background: #8de7d1;
+    border: 0;
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-size: 18px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: all 0.3s ease-in-out;
+}
+
+#openBtn:hover {
+    background: #a5fde7;
+}
